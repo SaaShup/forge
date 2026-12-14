@@ -1,0 +1,8 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "branchPrefix": "chore/",
+  "semanticCommits": "enabled",
+  "reviewers": ["fanshan"],
+  "minimumReleaseAge": "2 days",
+  "extends": ["config:recommended"]
+}
