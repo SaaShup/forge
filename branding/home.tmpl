@@ -1,0 +1,15 @@
+{{template "base/head" .}}
+<link rel="stylesheet" href="{{AppSubUrl}}/assets/saashup-branding/branding.css">
+<div role="main" aria-label="{{if .IsSigned}}{{ctx.Locale.Tr "dashboard"}}{{else}}{{ctx.Locale.Tr "home"}}{{end}}" class="page-content home saashup-branded-home">
+	<div class="tw-mb-8 tw-px-8">
+		<div class="center">
+			<img class="logo" width="220" height="220" src="{{AppSubUrl}}/assets/saashup-branding/saashup-logo.svg" alt="{{ctx.Locale.Tr "logo"}}">
+			<div class="hero">
+				<h1 class="ui icon header title saashup-home-title">SaaShup</h1>
+				<p class="saashup-home-description">A place to store your code, collaborate, and manage releases.</p>
+			</div>
+		</div>
+	</div>
+</div>
+<script src="{{AppSubUrl}}/assets/saashup-branding/branding.js" defer></script>
+{{template "base/footer" .}}
