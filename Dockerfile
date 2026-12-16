@@ -1,5 +1,8 @@
 FROM codeberg.org/forgejo/forgejo:15.0.13
 
+COPY branding/ /opt/saashup-branding/
+ENTRYPOINT ["/bin/sh", "/opt/saashup-branding/entrypoint.sh"]
+
 LABEL prometheus_address="forgejo:3000" \
       prometheus_scrape="true" \
       prometheus_path="/metrics"

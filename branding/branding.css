@@ -1,0 +1,72 @@
+@font-face {
+  font-family: 'SaaShup Manrope';
+  src: url('./manrope-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+/* SaaShup.com palette, restricted to the Forgejo sign-in page. */
+body:has(.user.signin #saashup-login-label),
+body:has(.saashup-branded-home) {
+  background: radial-gradient(ellipse at 50% 0, rgba(9, 121, 230, .08), transparent 38rem), #fff !important;
+  color: #0f1b2a;
+  font-family: 'SaaShup Manrope', ui-sans-serif, system-ui, sans-serif;
+}
+body:has(.user.signin #saashup-login-label) #navbar,
+body:has(.user.signin #saashup-login-label) .page-footer,
+body:has(.saashup-branded-home) #navbar,
+body:has(.saashup-branded-home) .page-footer {
+  background: #fff;
+  border-color: #e3e8ef;
+  color: #5c6b7c;
+}
+body:has(.user.signin #saashup-login-label) #navbar a,
+body:has(.user.signin #saashup-login-label) .page-footer a,
+body:has(.saashup-branded-home) #navbar a,
+body:has(.saashup-branded-home) .page-footer a { color: #0f1b2a; }
+body:has(.user.signin #saashup-login-label) #navbar a:hover,
+body:has(.user.signin #saashup-login-label) .page-footer a:hover,
+body:has(.saashup-branded-home) #navbar a:hover,
+body:has(.saashup-branded-home) .page-footer a:hover { color: #0979e6; }
+/* This navigation link duplicates the sign-in page. */
+body:has(.user.signin #saashup-login-label) #navbar .navbar-right a[href$='/user/login'] { display: none; }
+.user.signin:has(#saashup-login-label) {
+  font-family: 'SaaShup Manrope', ui-sans-serif, system-ui, sans-serif;
+}
+.user.signin:has(#saashup-login-label) .ui.top.attached.header {
+  color: #0f1b2a;
+  background: #fff;
+  border: 1px solid #e3e8ef;
+  border-bottom: 0;
+  border-radius: 16px 16px 0 0;
+  padding: 22px 24px 6px;
+}
+.user.signin:has(#saashup-login-label) .ui.attached.segment {
+  background: #fff;
+  border: 1px solid #e3e8ef;
+  border-top: 0;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 24px 70px rgba(9, 121, 230, .12);
+  color: #0f1b2a;
+  padding: 24px 32px 32px;
+}
+.saashup-brand-intro { text-align: center; padding: 4px 0 26px; }
+.saashup-brand-logo { width: 68px; height: 68px; object-fit: contain; }
+.saashup-brand-name { color: #0f1b2a; font-size: 24px; font-weight: 700; margin-top: 10px; }
+.saashup-brand-intro p { color: #5c6b7c; font-size: 14px; margin: 8px 0 0; }
+.user.signin #oauth2-login-navigator a:has(#saashup-login-label) {
+  --saashup-primary: #0979e6;
+  background: var(--saashup-primary) !important;
+  border: 0;
+  border-radius: 6px;
+  box-shadow: 0 8px 18px rgba(9, 121, 230, .16);
+  color: var(--saashup-button-text, #fff) !important;
+  font-weight: 700;
+  min-height: 48px;
+}
+.user.signin #oauth2-login-navigator a:has(#saashup-login-label):hover { filter: brightness(.92); }
+.user.signin #oauth2-login-navigator a:has(#saashup-login-label):focus-visible { outline: 3px solid #6fb2f3; outline-offset: 3px; }
+.saashup-branded-home { font-family: 'SaaShup Manrope', ui-sans-serif, system-ui, sans-serif; color: #0f1b2a; }
+.saashup-branded-home img.logo { width: 140px; height: 140px; object-fit: contain; }
+.saashup-branded-home .saashup-home-title { color: #0f1b2a; }
+.saashup-home-description { color: #5c6b7c; font-size: 17px; line-height: 1.6; margin: 12px auto 0; max-width: 32rem; }
