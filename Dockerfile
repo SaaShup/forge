@@ -1,7 +1,9 @@
-FROM codeberg.org/forgejo/forgejo:15.0.13
+FROM codeberg.org/forgejo/forgejo:15.0.14
 
 COPY branding/ /opt/saashup-branding/
 ENTRYPOINT ["/bin/sh", "/opt/saashup-branding/entrypoint.sh"]
+HEALTHCHECK --interval=30s --timeout=10s --start-period=60s --retries=3 \
+    CMD ["/bin/sh", "/opt/saashup-branding/healthcheck.sh"]
 
 LABEL prometheus_address="forgejo:3000" \
       prometheus_scrape="true" \
