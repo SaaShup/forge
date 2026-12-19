@@ -6,6 +6,12 @@ Build the image locally with:
 docker build -t saashup/forgejo:15.0.13 ./forge
 ```
 
+## Healthcheck
+
+Docker checks Forgejo’s health endpoint every 30 seconds, using the configured
+`FORGEJO__server__HTTP_PORT` and any path in `FORGEJO__server__ROOT_URL`. The
+container has 60 seconds to start before failures count toward its health status.
+
 ## Login branding
 
 The login and home pages use the SaaShup website's logo, font and palette, and the Keycloak sign-in
